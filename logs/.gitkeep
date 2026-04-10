@@ -1,0 +1,23 @@
+# Logs Directory
+
+This directory contains PM2 logs for the Ngoply Monitor.
+
+## Log Files:
+- `combined.log` - Combined output from all logs
+- `out.log` - Standard output logs
+- `error.log` - Error logs only
+
+## Viewing Logs:
+```bash
+# View all logs
+npm run pm2:logs
+
+# View error logs only
+npm run pm2:logs:error
+
+# View last 100 lines
+pm2 logs ngoply-monitor --lines 100
+
+# Clear logs
+pm2 flush ngoply-monitor
+```
